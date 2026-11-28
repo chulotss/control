@@ -13,7 +13,8 @@ board = "Uno";       % Tipo de placa
 
 
 pinPWM = "D10";            % Pin PWM motor
-dir1   = 'D9';           % Direccion 1
+dir1   = 'D9';          
+% Direccion 1
 dir2   = 'D8';           % Direccion 2
 pinEncA = "D2";           % Encoder canal A
 pinEncB = "D3";           % Encoder canal B

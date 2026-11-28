@@ -14,6 +14,7 @@ Puedes ejecutar:
 
 ```matlab
 close_system('Labo2parte2',0)
+labo3parte1
 ```
 
 **2. En MATLAB cambia a la carpeta del proyecto**, que ya sé que es:
